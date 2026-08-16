@@ -4,3 +4,6 @@
 
 # SWE per-ticket git worktrees — local only
 .swe-worktrees/
+
+# Node dependencies — local only
+node_modules/
