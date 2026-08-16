@@ -1,0 +1,13 @@
+{
+  "name": "helloglm",
+  "version": "0.1.0",
+  "description": "Simple CLI Hello World app",
+  "bin": {
+    "helloglm": "bin/helloglm.js"
+  },
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
