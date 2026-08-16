@@ -1,0 +1,6 @@
+
+# SWE pipeline artifacts (plans, reviews, archives) — local only
+.swe/
+
+# SWE per-ticket git worktrees — local only
+.swe-worktrees/

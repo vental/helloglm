@@ -1,0 +1,33 @@
+{
+  "_comment": "SWE pipeline session settings, committed with the repo. Bash(*) is intentional — the pipeline's discipline lives in prompt-level stop-and-ask gates (plan, PR), not in per-command permission prompts, which would interrupt an autonomous run. The deny list is defense-in-depth for catastrophic commands and still applies. If your repo already has a .claude/settings.json, merge these permissions into it rather than replacing the file.",
+  "permissions": {
+    "allow": [
+      "Bash(*)"
+    ],
+    "deny": [
+      "Bash(rm -r:*)",
+      "Bash(rm -rf:*)",
+      "Bash(rm -fr:*)",
+      "Bash(rm -rfv:*)",
+      "Bash(rm -frv:*)",
+      "Bash(rm -R:*)",
+      "Bash(rm -Rf:*)",
+      "Bash(rm -fR:*)",
+      "Bash(rm -Rfv:*)",
+      "Bash(rm -fRv:*)",
+      "Bash(rm --recursive:*)",
+      "Bash(git clean -f:*)",
+      "Bash(git clean -fd:*)",
+      "Bash(git clean -fdx:*)",
+      "Bash(git clean -fdX:*)",
+      "Bash(git clean -fx:*)",
+      "Bash(git clean -fX:*)",
+      "Bash(git push --force:*)",
+      "Bash(git push -f:*)",
+      "Bash(git push --force-with-lease:*)",
+      "Bash(git branch -D:*)",
+      "Bash(git worktree remove --force:*)",
+      "Bash(dd of=:*)"
+    ]
+  }
+}
